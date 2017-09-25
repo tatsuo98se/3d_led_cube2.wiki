@@ -3,16 +3,15 @@ Welcome to the 3d_led_cube2 wiki!
 仕様メモ
 
 
-
-
+表示命令
+```
 show:{
   "orders":[
     {
-      "id":(string),
-      "offset":(int)  -- optional default = 0
-      "lifetime":(int) -- ms optional default = 1000
-      param:{
-        
+      "id":"(order_id:)",
+      "lifetime":(time for display),
+      "param":{
+        (order specific parameters.)
       }
     },
     {
@@ -22,9 +21,20 @@ show:{
     ...
   ]
 }[改行]
+```
 
-abort:[改行]
- 
+表示中断命令
+```
+abort[改行]
+```
+
+| key | 仕様 |
+| ----- | ----- |
+| id | LED表示命令を表す識別子。IDの種類は後述 | 
+| lifetime | |
+| param | |
+
+
 offset 任意
 param idに依存
 
