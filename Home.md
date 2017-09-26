@@ -8,24 +8,26 @@ Welcome to the 3d_led_cube2 wiki!
 show:{
   "orders":[
     {
-      "id":"(order_id:)",
+      "id":"(order id)",
       "lifetime":(time for display),
       "param":{
         (order specific parameters.)
       }
     },
-    {
-    },
-    {
+      "id":"(order id)",
+      "lifetime":(time for display),
+      "param":{
+        (order specific parameters.)
+      }    {
     },
     ...
   ]
-}[改行]
+}[改行(\n)]
 ```
 
 表示中断命令
 ```
-abort[改行]
+abort[改行(\n)]
 ```
 
 | key | 仕様 |
@@ -42,43 +44,23 @@ Order ID 仕様
 
 Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"filter-"から始まるものの3つの種類がある。
 
-| order id | 仕様 | パラメータ(param) |
-| ----- | ----- | ----- |
-| object-0 | all clear | なし |
-| object-1 | a dot | なし |
-| object-2 | firework | なし |
-| object-3 | ripple | なし |
-| object-4 | bitmap(16x32) | なし |
-| object-5 | dots(100) | なし |
+| order id | 仕様 | パラメータ(param) | 概要 |
+| ----- | ----- | ----- | ---- |
+| object-0 | all clear | なし | 何も表示しない |
+| object-1 | a dot(仮) | なし | ランダムな位置にドット表示するだけ | 
+| object-2 | firework(仮) | ランダムな位置に花火(爆発?) |
+| object-3 | ripple(仮) | なし | ランダムな位置に波紋 |
+| object-4 | bitmap(16x32)(仮) | "bitmap" : (8bit x 3でRGBを表現したビットマップデータをBase64形式にエンコードしたもの), "z":(前後方向の座標) | ビットマップを表示 |
 
 
 | order id | 仕様 | パラメータ(param) |
 | ----- | ----- | ------ |
 | ctrl-0 | reserved | なし |
-| ctrl-1 | loop until next loop | "count":(loop count). 省略可能。省略時は3と同じ |
+| ctrl-1 | loop | "count":(loop count). 省略可能。省略時は3と同じ |
 
-| order id | 仕様 | パラメータ(param) |
-| ----- | ----- | ------ |
-| filter-0 | no filter | なし |
-| filter-1 | wave | なし |
-| filter-2 | color | なし |
+| order id | 仕様 | パラメータ(param) |  概要 |
+| ----- | ----- | ------ | ----- |
+| filter-0 | no filter | なし | フィルターをリセットする |
+| filter-1 | wave | なし | 奥行きに対して振幅するフィルター |
+| filter-2 | color | なし | 奥行きに対して色を変えるフィルター |
 
-パラメータ仕様
-
-|
-object-0 no param
-object-1 no param
-object-2 no param
-
-object-4 param:{bitmap:"(888)", "depth":}
-object-5 no param
-
-ctrl-1 -- (optional) param:{count:(int)} - loopcount default=TBD
-
-filter-0 no param
-filter-1 no param
-filter-2 no param
-filter-3 no param
-
-課題
-横方向 = 同時表示の概念
