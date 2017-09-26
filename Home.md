@@ -4,6 +4,8 @@ Welcome to the 3d_led_cube2 wiki!
 
 ## 表示命令
 
+※以下は見やすくするため、改行しているが、実際のコードではJsonに改行を含めないこと※
+
 showの場合
 ```
 show:{
@@ -79,3 +81,11 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | filter-1 | wave | なし | 奥行きに対して振幅するフィルター |
 | filter-2 | color | なし | 奥行きに対して色を変えるフィルター |
 
+## 例
+
+filter-1, object-1, ctrl-1, object-2 の順番で表示命令
+filter-1がかかり、以降のobjectを表示。ctrl-1のループ命令の作用により、object-2は3回表示される
+
+```
+show:{  "orders":[{"id":"filter-1"},{"id":"object-1"},{"id":"ctrl-1"},{"id":"object-2"}] }\n
+```
