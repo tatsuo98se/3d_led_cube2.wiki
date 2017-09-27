@@ -1,6 +1,6 @@
 Welcome to the 3d_led_cube2 wiki!
 
-# 仕様メモ
+# ledフレームワークのTCP通信仕様
 
 ## 表示命令
 
@@ -50,8 +50,8 @@ abort[改行(\n)]
 | key | 仕様 |
 | ----- | ----- |
 | id | LED表示命令を表す識別子。IDの種類は後述 | 
-| lifetime | 表示時間(秒)。省略可能。省略時は5 |
-| param | order固有のパラメータを指定する。仕様はoderによってことなる |
+| lifetime | 表示時間(秒)。省略可能。省略時は5。objectのみ有効 |
+| param | order固有のパラメータを指定する。仕様はoderによって異なる |
 
 
 offset 任意
@@ -61,31 +61,37 @@ param idに依存
 
 Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"filter-"から始まるものの3つの種類がある。
 
-| order id | 名前 | パラメータ(param) | 仕様概要 |
-| ----- | ----- | ----- | ---- |
-| object-0 | all clear | なし | 何も表示しない状態にする |
-| object-1 | a dot(仮) | なし | ランダムな位置にドット表示するだけ | 
-| object-2 | firework(仮) | ランダムな位置に花火(爆発?) |
-| object-3 | ripple(仮) | なし | ランダムな位置に波紋 |
-| object-4 | bitmap(16x32)(仮) | "bitmap" : (8bit x 3でRGBを表現したビットマップデータをBase64形式にエンコードしたもの), "z":(前後方向の座標) | ビットマップを表示 |
+#### object - 表示系
 
+| order id | パラメータ(param) | 仕様概要 |
+| ----- |  ----- | ---- |
+| object-clear |  なし | 何も表示しない状態にする |
+| object-fill | なし | 赤で塗りつぶし | 
+| object-ripple |  ランダムな位置に波紋 |
+| object-mario | なし | マリ◯を表示 |
+| object-mario-run1 | なし | 走っている状態のマリ◯1 |
+| object-mario-run2 | なし | 走っている状態のマリ◯2 |
+| object-bitmap | bitmap(16x32) | "bitmap" : (画像ファイル自体をBase64形式にエンコードしたもの), "z":(前後方向の座標) | ビットマップを表示 |
 
-| order id | 名前 | パラメータ(param) |
-| ----- | ----- | ------ |
-| ctrl-0 | reserved | なし |
-| ctrl-1 | loop | "count":(loop count). 省略可能。省略時は3と同じ |
+#### ctrl - 制御系
 
-| order id | 名前 | パラメータ(param) |  仕様概要 |
-| ----- | ----- | ------ | ----- |
-| filter-0 | no filter | なし | フィルターをリセットする |
-| filter-1 | wave | なし | 奥行きに対して振幅するフィルター |
-| filter-2 | color | なし | 奥行きに対して色を変えるフィルター |
+| order id | パラメータ(param) |
+| ----- | ------ |
+| ctrl-loop | "count":(loop count). 省略可能。省略時は3と同じ。指定した場合は、ctrl-loopで挟まれた命令を繰り返し実行 |
+
+#### filter - フィルター・エフェクト系
+
+| order id |  パラメータ(param) |  仕様概要 |
+| ----- | ------ | ----- |
+| filter-clear |  なし | フィルターをリセットする |
+| filter-wave |  なし | 奥行きに対して振幅するフィルター |
+| filter-hsv |  なし | 奥行きに対して色を変えるフィルター |
 
 ## 例
 
-filter-1, object-1, ctrl-1, object-2 の順番で表示命令
-filter-1がかかり、以降のobjectを表示。ctrl-1のループ命令の作用により、object-2は3回表示される
+filter-wave, object-fill, ctrl-loop, object-ripple の順番で表示命令
+filter-waveがかかり、以降のobjectを表示。ctrl-loopのループ命令の作用により、object-rippleは3回表示される
 
 ```
-show:{  "orders":[{"id":"filter-1"},{"id":"object-1"},{"id":"ctrl-1"},{"id":"object-2"}] }\n
+show:{  "orders":[{"id":"filter-wave"},{"id":"object-fill"},{"id":"ctrl-loop"},{"id":"object-ripple"}] }\n
 ```
