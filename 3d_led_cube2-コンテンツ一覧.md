@@ -14,6 +14,8 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | object-bitmap | bitmap(16x32) | "bitmap" : (画像ファイル自体をBase64形式にエンコードしたもの), "z":(前後方向の座標)にビットマップを表示  | 実装済み |
 | object-cube | なし | 森さんコンテンツのCUBE。四角が外に広がり続ける | 野口 実装済み |
 | object-sphere | なし | 森さんコンテンツのSPHERE。丸が外に広がり続ける | 野口 実装済み |
+| object-skewed-cube | なし | 森さんコンテンツのSKEWED CUBE。<br>横回転しながら四角が外に広がり続ける | 野口 実装済み |
+| object-skewed-sphere | なし | 森さんコンテンツのSKEWED SPHERE。<br>横回転しながら丸が外に広がり続ける | 野口 実装済み |
 | object-repbang | なし | 森さんコンテンツのRepBang。散って集まってまた散って | 野口 対応中 |
 | object-xxx |  | (動作概要) | 福島 調査中 |
 
