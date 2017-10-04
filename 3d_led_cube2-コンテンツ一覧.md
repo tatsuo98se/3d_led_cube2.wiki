@@ -11,6 +11,7 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | object-mario | なし | マリ◯を表示 | 実装済み |
 | object-mario-run1 | なし | 走っている状態のマリ◯1 | 実装済み |
 | object-mario-run2 | なし | 走っている状態のマリ◯2 | 実装済み |
+| object-mario-run-anime | なし | 走るマリオ(アニメ) | 実装済み |
 | object-bitmap | bitmap(16x32) | "bitmap" : (画像ファイル自体をBase64形式にエンコードしたもの), "z":(前後方向の座標)にビットマップを表示  | 実装済み |
 | object-cube | なし | 森さんコンテンツのCUBE。四角が外に広がり続ける | 野口 実装済み |
 | object-sphere | なし | 森さんコンテンツのSPHERE。丸が外に広がり続ける | 野口 実装済み |
