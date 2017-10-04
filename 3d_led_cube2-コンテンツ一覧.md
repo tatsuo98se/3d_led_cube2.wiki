@@ -17,7 +17,8 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | object-skewed-cube | なし | 森さんコンテンツのSKEWED CUBE。<br>横回転しながら四角が外に広がり続ける | 野口 実装済み |
 | object-skewed-sphere | なし | 森さんコンテンツのSKEWED SPHERE。<br>横回転しながら丸が外に広がり続ける | 野口 実装済み |
 | object-repbang | なし | 森さんコンテンツのRepBang。散って集まってまた散って | 野口 対応中 |
-| object-fireworks | なし | 花火 | 福島 対応中 |
+| object-fireworks | なし | 森さんコンテンツのfireworks。花火 | 福島 実装済み |
+| object-balls | なし | 森さんコンテンツのballs。ボール群がCubeの中 | 福島 実装済み |
 | object-xxx |  | (動作概要) | 福島 調査中 |
 
 
