@@ -28,6 +28,8 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | order id | パラメータ(param) |
 | ----- | ------ |
 | ctrl-loop | "count":(loop count). 省略可能。省略時は3と同じ。指定した場合は、ctrl-loopで挟まれた命令を繰り返し実行 |
+| ctrl-overlap | "time":(オブジェクト間を重ねる秒数). 省略可能。省略時は2秒 |
+| ctrl-inout-effect | オブジェクトの切り替わり時のエフェクト。徐々にアルファチャネルの値を変える |
 
 #### filter - フィルター・エフェクト系
 
