@@ -20,7 +20,7 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | object-mario-run-anime | なし | 走るマ◯オ(アニメ) | 実装済み |
 | object-mario-jump-anime | なし | ジャンプマ◯オ(アニメ) | 野口 実装済み |
 | object-mario-runandjump-anime | なし | 走ってジャンプするマ◯オ(アニメ) | 野口 実装済み |
-| object-drop-mushroom | なし | きのこが落ちてくる。強制的に次のオブジェクトにオーバーラップ表示する | 福島 実装済み |
+| object-drop-mushroom | なし | なんか巨大化できそうなキノコが落ちてくる | 福島 実装済み |
 | object-bitmap | bitmap(16x32) | "bitmap" : (画像ファイル自体をBase64形式にエンコードしたもの), "z":(前後方向の座標)にビットマップを表示  | 実装済み |
 | object-cube | なし | 森さんコンテンツのCUBE。四角が外に広がり続ける | 野口 実装済み |
 | object-sphere | なし | 森さんコンテンツのSPHERE。丸が外に広がり続ける | 野口 実装済み |
