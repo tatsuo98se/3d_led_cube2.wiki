@@ -15,8 +15,14 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | object-fill | なし | 赤で塗りつぶし | 実装済み |
 | object-ripple |  なし | ランダムな位置に波紋 |実装済み |
 | object-mario | なし | マリ◯を表示 | 実装済み |
-| object-mario-run1 | なし | 走っている状態のマリ◯1 | 実装済み |
-| object-mario-run2 | なし | 走っている状態のマリ◯2 | 実装済み |
+| object-mario-run1 | thick | 走っている状態のマリ◯1 | 実装済み |
+| object-mario-run2 | thick | 走っている状態のマリ◯2 | 実装済み |
+| object-mario-jump | thick | ジャンプ状態のマリ◯2 | 実装済み |
+| object-s-mario | なし | スーパーマリ◯を表示 | 実装済み |
+| object-s-mario-run1 | thick | 走っている状態のスーパーマリ◯1 | 実装済み |
+| object-s-mario-run2 | thick | 走っている状態のスーパーマリ◯2 | 実装済み |
+| object-star | なし | 3Dの星 | 実装済み |
+| object-heart | なし | 3Dのハート | 実装済み |
 | object-mario-run-anime | なし | 走るマ◯オ(アニメ) | 実装済み |
 | object-mario-jump-anime | なし | ジャンプマ◯オ(アニメ) | 野口 実装済み |
 | object-mario-runandjump-anime | なし | 走ってジャンプするマ◯オ(アニメ) | 野口 実装済み |
@@ -39,13 +45,20 @@ Order IDは、"object-"から始まるもの、"ctrl-"から始まるもの、"f
 | ctrl-loop | "count":(loop count). 省略可能。省略時は3と同じ。指定した場合は、ctrl-loopで挟まれた命令を繰り返し実行 |
 | ctrl-overlap | "time":(オブジェクト間を重ねる秒数). 省略可能。省略時は2秒 |
 | ctrl-inout-effect | オブジェクトの切り替わり時のエフェクト。徐々にアルファチャネルの値を変える |
+| ctrl-filter-clear | 現在有効のフィルターをすべて削除 |
 
 #### filter - フィルター・エフェクト系
 
 | order id |  パラメータ(param) |  仕様概要 | 担当・実装状況 |
 | ----- | ------ | ----- | ----- |
-| filter-clear |  なし | フィルターをリセットする | 実装済み |
+| filter-hsv |  なし | 奥行きに対して色を変えるフィルター | 実装済み |
 | filter-wave |  なし | 奥行きに対して振幅するフィルター | 実装済み |
 | filter-flat-wave |  なし | 奥行きに対して振幅するフィルター。２次元にまるめる | 実装済み |
-| filter-hsv |  なし | 奥行きに対して色を変えるフィルター | 実装済み |
 | filter-skewed |  | y軸を中心に回る | 福島 実装済み |
+| filter-jump |  | ジャンプする | 福島 実装済み |
+| filter-rainbow |  | 色を虹色にする | 福島 実装済み |
+| filter-bk-mountain |  | 山の背景を表示 | 福島 実装済み |
+| filter-bk-grass |  | 草原の背景 | 福島 実装済み |
+| filter-bk-cloud |  | 雲の背景 | 福島 実装済み |
+| filter-bk-wave |  | 海の背景 | 福島 実装済み |
+| filter-bk-snows |  | 雪の背景 | 福島 実装済み |
