@@ -12,15 +12,13 @@ http://(サーバーのIP)/api/show
     {
       "id":"(order id)",
       "lifetime":(time for display),
-      "param":{
-        (order specific parameters.)
-      }
+      "(other param)":"(depend on type of param)"
+
     },
       "id":"(order id)",
       "lifetime":(time for display),
-      "param":{
-        (order specific parameters.)
-      }    {
+      "(other param)":"(depend on type of param)"
+
     },
     ...
   ]
